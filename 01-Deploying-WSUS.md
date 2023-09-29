@@ -29,5 +29,18 @@
 10. Choose Next accepting defaults until you reach this page and choose Start Connecting
 ![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/5740df2c-74f7-4fc5-bb26-076cf0ace42a)
 
+11. Choose Next specify Languages that you might want, choose Next. For Products, in this use case we will leave all Windows checked, and additionally select Microsoft 365 Apps/Office 2019/Office LTSC
+![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/0545920a-8361-486d-9439-9551d3d216fd)
 
+12. Choose Next and for this purpose we are going to select All Classifications
+![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/f59ea050-6ee5-43da-a4ce-caaa5b78dc5f)
+
+13. Choose Next and then select your Sync Schedule
+![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/c815d8af-fa6b-46db-82ad-9e55d3e25224)
+
+14. Choose Next, check Begin initial synchronization
+![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/b8c94822-2d48-4e07-8c80-34a90e8f0d00)
+
+15. Choose Next and then Finish
+![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/0714ad64-72e3-472c-8ea3-729cad00d3ae)
 
