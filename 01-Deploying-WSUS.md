@@ -1,4 +1,7 @@
+# Introduction
+This assumes you have already created and Windows 2022 Server instance. These steps will guide you through the initial configuration of WSUS for the purposes of using this repository.
 
+# Configuring WSUS
 1. Create a Folder named WSUS in the root of C:\
 ![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/8bcdd49e-9cca-4853-87ba-fd8ecda515fb)
 
