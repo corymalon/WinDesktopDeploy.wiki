@@ -12,6 +12,7 @@
 6. Choose Next until you reach Confirmation and then choose Install
 ![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/325657d9-766d-4a39-9137-2064669cc147)
 7. Choose Close
+
 ![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/0a2df3e7-77db-4c6a-b8c5-3e57e0c9000e)
 8. In Server Manager choose the alert flag and then choose Launch Post-Installation tasks
 ![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/c5ec7b73-fbd1-4832-b2a6-25c4a762f922)
