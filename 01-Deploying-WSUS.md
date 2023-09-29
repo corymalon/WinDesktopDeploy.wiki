@@ -47,4 +47,7 @@
 16. Expand your Computer and select Synchronizations and you should see your first sync running
 ![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/8dbf77de-31c2-4ddf-960d-a927fa230432)
 
+17. Once the sync has finished Go to Options -> Automatic Approvals and enable the Default Automatic Approval Rule and then choose Run Rule
+![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/7ea75673-cf90-4562-be72-dfeac72f7374)
+
 
