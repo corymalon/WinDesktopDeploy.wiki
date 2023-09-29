@@ -1,5 +1,5 @@
 # Introduction
-This assumes you have already created and Windows 2022 Server instance. These steps will guide you through the initial configuration of WSUS for the purposes of using this repository.
+This assumes you have already created and Windows Server 2022 instance. These steps will guide you through the initial configuration of WSUS for the purposes of using this repository.
 
 # Configuring WSUS
 1. Create a Folder named WSUS in the root of C:\
