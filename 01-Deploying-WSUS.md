@@ -44,3 +44,7 @@
 15. Choose Next and then Finish
 ![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/0714ad64-72e3-472c-8ea3-729cad00d3ae)
 
+16. Expand your Computer and select Synchronizations and you should see your first sync running
+![image](https://github.com/corymalon/WinDesktopDeploy/assets/96668487/8dbf77de-31c2-4ddf-960d-a927fa230432)
+
+
