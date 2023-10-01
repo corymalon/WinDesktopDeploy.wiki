@@ -35,3 +35,5 @@ You will need to define the following variables.
 
 - `$TempPath` - Location where files are stored during install. e.g. C:\Temp
 - `$WSUSEnable` - Enables use of WSUS for Windows updates. Value 1 or 0
+
+`<$>`{.haskell}
