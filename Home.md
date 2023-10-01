@@ -20,7 +20,7 @@ You will need to define the `$Destination` variable. This should be a mapped net
 ### Setup.ps1
 You will need to define the following variables.
 
- - ` $TempPath ` - Location where files are stored during install. e.g. C:\Temp
+ - `$TempPath` - Location where files are stored during install. e.g. C:\Temp
  - `$SourcePath` - Mapped drive where media is located. e.g. M:\Deploy
  - `$WSUSEnable` - Enables use of WSUS for Windows updates. Value 1 or 0
 
