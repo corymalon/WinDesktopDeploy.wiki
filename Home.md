@@ -37,5 +37,4 @@ You will need to define the following variables.
 - `$WSUSEnable` - Enables use of WSUS for Windows updates. Value `1` or `0`
 
 ## Demo
-[![](https://markdown-videos-api.jorgenkh.no/youtube/CxkScz8vrnM?si=ZC-bVTJO5HGqXCGV)](https://youtu.be/CxkScz8vrnM?si=ZC-bVTJO5HGqXCGV)
 [![](https://markdown-videos-api.jorgenkh.no/youtube/CxkScz8vrnM)](https://youtu.be/CxkScz8vrnM)
