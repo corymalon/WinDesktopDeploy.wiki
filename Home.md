@@ -37,4 +37,6 @@ You will need to define the following variables.
 - `$WSUSEnable` - Enables use of WSUS for Windows updates. Value `1` or `0`
 
 ## Demo
+<div class="demo">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/CxkScz8vrnM?si=ZfeXnRf656P2sGCk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
